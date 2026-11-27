@@ -1,0 +1,20 @@
+# Python & Notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+.DS_Store
+
+# Datasets & Model Weights (NEVER commit large data to GitHub!)
+data/raw/
+datasets/
+*.bin
+*.tgz
+*.zip
+*.pt
+*.pth
+*.onnx
+
+# Large rendered videos
+outputs/*.mp4
